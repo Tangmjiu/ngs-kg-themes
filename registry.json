@@ -14,6 +14,18 @@
       "tags": ["dark", "glassmorphism", "purple", "official"],
       "file_size_bytes": 512000,
       "min_app_version": "2.0.0"
+    },
+    {
+      "id": "jekyll",
+      "name": "Jekyll",
+      "author": "mjiutang",
+      "version": 2,
+      "description": "Light 暖琥珀 · Dark 冷靛蓝 — 展示 30 色系统能力，无自定义图片",
+      "preview_url": "https://raw.githubusercontent.com/Tangmjiu/ngs-kg-themes/main/themes/jekyll/preview.png",
+      "download_url": "https://raw.githubusercontent.com/Tangmjiu/ngs-kg-themes/main/themes/jekyll/jekyll.zip",
+      "tags": ["demo", "light", "dark", "dual-color"],
+      "file_size_bytes": 7287,
+      "min_app_version": "2.0.0"
     }
   ]
 }
